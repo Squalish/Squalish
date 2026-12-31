@@ -4,4 +4,4 @@ Hi! I'm a self-taught coder and a music composer that does all sorts of things f
 
 I dunno what else to put for now.
 
--# Also no, I'm not open for any job offers or any comms or anything...
+Also no, I'm not open for any job positions or any comms or anything so stop sending
